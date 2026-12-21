@@ -1,0 +1,13 @@
+data_status,farm_id,tunnel_id,location,structure_type,length_m,width_m,crop,variety,planting_date,plants
+SYNTHETIC,GF01,T01,Site 1,low-cost plastic tunnel,20,6,tomato,Manisha,2026-08-10,240
+SYNTHETIC,GF01,T02,Site 1,bamboo plastic tunnel,15,5,tomato,Samjhana,2026-08-13,150
+SYNTHETIC,GF02,T03,Site 1,plastic house,25,5,tomato,Samjhana,2026-08-24,250
+SYNTHETIC,GF02,T04,Site 1,plastic house,15,5,tomato,Srijana,2026-08-17,150
+SYNTHETIC,GF03,T05,Site 2,low-cost plastic tunnel,20,5,tomato,Samjhana,2026-08-19,200
+SYNTHETIC,GF03,T06,Site 2,bamboo plastic tunnel,15,5,tomato,Manisha,2026-08-21,150
+SYNTHETIC,GF04,T07,Site 2,bamboo plastic tunnel,25,5,tomato,Samjhana,2026-08-25,250
+SYNTHETIC,GF04,T08,Site 2,low-cost plastic tunnel,25,4,tomato,Samjhana,2026-08-11,200
+SYNTHETIC,GF05,T09,Site 3,plastic house,25,6,tomato,Srijana,2026-08-12,300
+SYNTHETIC,GF05,T10,Site 3,bamboo plastic tunnel,20,4,tomato,Srijana,2026-08-27,160
+SYNTHETIC,GF06,T11,Site 3,bamboo plastic tunnel,25,4,tomato,Samjhana,2026-08-17,200
+SYNTHETIC,GF06,T12,Site 3,bamboo plastic tunnel,25,6,tomato,Manisha,2026-08-29,300

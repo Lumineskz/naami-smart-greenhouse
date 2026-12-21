@@ -1,0 +1,361 @@
+data_status,tunnel_id,plant_id,date,position,visible_symptom,observation_notes
+SYNTHETIC,T01,T01-P01,2026-11-10,centre,none,
+SYNTHETIC,T01,T01-P02,2026-11-10,centre,none,
+SYNTHETIC,T01,T01-P03,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T01,T01-P04,2026-11-10,centre,none,
+SYNTHETIC,T01,T01-P05,2026-11-10,centre,fruit drop,expert not yet consulted
+SYNTHETIC,T01,T01-P06,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T01,T01-P07,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P08,2026-11-10,centre,fruit drop,expert not yet consulted
+SYNTHETIC,T01,T01-P09,2026-11-10,entrance,none,
+SYNTHETIC,T01,T01-P10,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P11,2026-11-10,centre,none,
+SYNTHETIC,T01,T01-P12,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T01,T01-P13,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T01,T01-P14,2026-11-10,centre,none,
+SYNTHETIC,T01,T01-P15,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P16,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T01,T01-P17,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T01,T01-P18,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P19,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P20,2026-11-10,entrance,none,
+SYNTHETIC,T01,T01-P21,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T01,T01-P22,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P23,2026-11-10,entrance,none,
+SYNTHETIC,T01,T01-P24,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P25,2026-11-10,centre,none,
+SYNTHETIC,T01,T01-P26,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T01,T01-P27,2026-11-10,entrance,none,
+SYNTHETIC,T01,T01-P28,2026-11-10,sides,none,
+SYNTHETIC,T01,T01-P29,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T01,T01-P30,2026-11-10,sides,none,
+SYNTHETIC,T02,T02-P01,2026-11-10,sides,none,
+SYNTHETIC,T02,T02-P02,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T02,T02-P03,2026-11-10,centre,wilting,expert not yet consulted
+SYNTHETIC,T02,T02-P04,2026-11-10,sides,none,
+SYNTHETIC,T02,T02-P05,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T02,T02-P06,2026-11-10,centre,none,
+SYNTHETIC,T02,T02-P07,2026-11-10,centre,none,
+SYNTHETIC,T02,T02-P08,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T02,T02-P09,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T02,T02-P10,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P11,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P12,2026-11-10,sides,none,
+SYNTHETIC,T02,T02-P13,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P14,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P15,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P16,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T02,T02-P17,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P18,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P19,2026-11-10,centre,none,
+SYNTHETIC,T02,T02-P20,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T02,T02-P21,2026-11-10,entrance,leaf damage,expert not yet consulted
+SYNTHETIC,T02,T02-P22,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T02,T02-P23,2026-11-10,centre,none,
+SYNTHETIC,T02,T02-P24,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T02,T02-P25,2026-11-10,centre,none,
+SYNTHETIC,T02,T02-P26,2026-11-10,entrance,none,
+SYNTHETIC,T02,T02-P27,2026-11-10,centre,none,
+SYNTHETIC,T02,T02-P28,2026-11-10,sides,none,
+SYNTHETIC,T02,T02-P29,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T02,T02-P30,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T03,T03-P01,2026-11-10,entrance,none,
+SYNTHETIC,T03,T03-P02,2026-11-10,entrance,none,
+SYNTHETIC,T03,T03-P03,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P04,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T03,T03-P05,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T03,T03-P06,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T03,T03-P07,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T03,T03-P08,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T03,T03-P09,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P10,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T03,T03-P11,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P12,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P13,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P14,2026-11-10,entrance,none,
+SYNTHETIC,T03,T03-P15,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T03,T03-P16,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T03,T03-P17,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T03,T03-P18,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T03,T03-P19,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P20,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P21,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T03,T03-P22,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P23,2026-11-10,sides,none,
+SYNTHETIC,T03,T03-P24,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T03,T03-P25,2026-11-10,centre,none,
+SYNTHETIC,T03,T03-P26,2026-11-10,entrance,flower drop,expert not yet consulted
+SYNTHETIC,T03,T03-P27,2026-11-10,entrance,none,
+SYNTHETIC,T03,T03-P28,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T03,T03-P29,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T03,T03-P30,2026-11-10,entrance,none,
+SYNTHETIC,T04,T04-P01,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P02,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P03,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T04,T04-P04,2026-11-10,sides,fruit drop,expert not yet consulted
+SYNTHETIC,T04,T04-P05,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T04,T04-P06,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T04,T04-P07,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T04,T04-P08,2026-11-10,entrance,none,
+SYNTHETIC,T04,T04-P09,2026-11-10,entrance,none,
+SYNTHETIC,T04,T04-P10,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P11,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P12,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P13,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P14,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T04,T04-P15,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T04,T04-P16,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P17,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P18,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T04,T04-P19,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P20,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P21,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P22,2026-11-10,sides,none,
+SYNTHETIC,T04,T04-P23,2026-11-10,entrance,none,
+SYNTHETIC,T04,T04-P24,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P25,2026-11-10,entrance,none,
+SYNTHETIC,T04,T04-P26,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P27,2026-11-10,centre,none,
+SYNTHETIC,T04,T04-P28,2026-11-10,entrance,none,
+SYNTHETIC,T04,T04-P29,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T04,T04-P30,2026-11-10,sides,none,
+SYNTHETIC,T05,T05-P01,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T05,T05-P02,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P03,2026-11-10,sides,none,
+SYNTHETIC,T05,T05-P04,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T05,T05-P05,2026-11-10,entrance,none,
+SYNTHETIC,T05,T05-P06,2026-11-10,sides,none,
+SYNTHETIC,T05,T05-P07,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T05,T05-P08,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P09,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P10,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T05,T05-P11,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P12,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T05,T05-P13,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T05,T05-P14,2026-11-10,entrance,none,
+SYNTHETIC,T05,T05-P15,2026-11-10,entrance,none,
+SYNTHETIC,T05,T05-P16,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P17,2026-11-10,entrance,none,
+SYNTHETIC,T05,T05-P18,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T05,T05-P19,2026-11-10,entrance,none,
+SYNTHETIC,T05,T05-P20,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P21,2026-11-10,sides,none,
+SYNTHETIC,T05,T05-P22,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T05,T05-P23,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T05,T05-P24,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T05,T05-P25,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P26,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P27,2026-11-10,entrance,none,
+SYNTHETIC,T05,T05-P28,2026-11-10,sides,none,
+SYNTHETIC,T05,T05-P29,2026-11-10,centre,none,
+SYNTHETIC,T05,T05-P30,2026-11-10,centre,wilting,expert not yet consulted
+SYNTHETIC,T06,T06-P01,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T06,T06-P02,2026-11-10,centre,fruit drop,expert not yet consulted
+SYNTHETIC,T06,T06-P03,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P04,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P05,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T06,T06-P06,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P07,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P08,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P09,2026-11-10,centre,wilting,expert not yet consulted
+SYNTHETIC,T06,T06-P10,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P11,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P12,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P13,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P14,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P15,2026-11-10,entrance,none,
+SYNTHETIC,T06,T06-P16,2026-11-10,entrance,none,
+SYNTHETIC,T06,T06-P17,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P18,2026-11-10,entrance,none,
+SYNTHETIC,T06,T06-P19,2026-11-10,entrance,leaf damage,expert not yet consulted
+SYNTHETIC,T06,T06-P20,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T06,T06-P21,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P22,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T06,T06-P23,2026-11-10,entrance,none,
+SYNTHETIC,T06,T06-P24,2026-11-10,entrance,leaf damage,expert not yet consulted
+SYNTHETIC,T06,T06-P25,2026-11-10,entrance,none,
+SYNTHETIC,T06,T06-P26,2026-11-10,entrance,none,
+SYNTHETIC,T06,T06-P27,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P28,2026-11-10,centre,none,
+SYNTHETIC,T06,T06-P29,2026-11-10,sides,none,
+SYNTHETIC,T06,T06-P30,2026-11-10,centre,fruit drop,expert not yet consulted
+SYNTHETIC,T07,T07-P01,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T07,T07-P02,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P03,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T07,T07-P04,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T07,T07-P05,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P06,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P07,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P08,2026-11-10,centre,none,
+SYNTHETIC,T07,T07-P09,2026-11-10,centre,none,
+SYNTHETIC,T07,T07-P10,2026-11-10,centre,none,
+SYNTHETIC,T07,T07-P11,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P12,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T07,T07-P13,2026-11-10,sides,none,
+SYNTHETIC,T07,T07-P14,2026-11-10,sides,none,
+SYNTHETIC,T07,T07-P15,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P16,2026-11-10,centre,none,
+SYNTHETIC,T07,T07-P17,2026-11-10,centre,none,
+SYNTHETIC,T07,T07-P18,2026-11-10,sides,none,
+SYNTHETIC,T07,T07-P19,2026-11-10,entrance,leaf damage,expert not yet consulted
+SYNTHETIC,T07,T07-P20,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T07,T07-P21,2026-11-10,sides,none,
+SYNTHETIC,T07,T07-P22,2026-11-10,sides,none,
+SYNTHETIC,T07,T07-P23,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T07,T07-P24,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T07,T07-P25,2026-11-10,centre,none,
+SYNTHETIC,T07,T07-P26,2026-11-10,sides,none,
+SYNTHETIC,T07,T07-P27,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T07,T07-P28,2026-11-10,entrance,none,
+SYNTHETIC,T07,T07-P29,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T07,T07-P30,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T08,T08-P01,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T08,T08-P02,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P03,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T08,T08-P04,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P05,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T08,T08-P06,2026-11-10,centre,flower drop,expert not yet consulted
+SYNTHETIC,T08,T08-P07,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P08,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P09,2026-11-10,centre,flower drop,expert not yet consulted
+SYNTHETIC,T08,T08-P10,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P11,2026-11-10,centre,none,
+SYNTHETIC,T08,T08-P12,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P13,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P14,2026-11-10,centre,none,
+SYNTHETIC,T08,T08-P15,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T08,T08-P16,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T08,T08-P17,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P18,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P19,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P20,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P21,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P22,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T08,T08-P23,2026-11-10,centre,none,
+SYNTHETIC,T08,T08-P24,2026-11-10,entrance,none,
+SYNTHETIC,T08,T08-P25,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P26,2026-11-10,centre,none,
+SYNTHETIC,T08,T08-P27,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T08,T08-P28,2026-11-10,centre,none,
+SYNTHETIC,T08,T08-P29,2026-11-10,sides,none,
+SYNTHETIC,T08,T08-P30,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P01,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T09,T09-P02,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T09,T09-P03,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P04,2026-11-10,sides,none,
+SYNTHETIC,T09,T09-P05,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T09,T09-P06,2026-11-10,sides,none,
+SYNTHETIC,T09,T09-P07,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T09,T09-P08,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T09,T09-P09,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T09,T09-P10,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P11,2026-11-10,centre,wilting,expert not yet consulted
+SYNTHETIC,T09,T09-P12,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P13,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T09,T09-P14,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T09,T09-P15,2026-11-10,sides,leaf damage,expert not yet consulted
+SYNTHETIC,T09,T09-P16,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P17,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P18,2026-11-10,sides,none,
+SYNTHETIC,T09,T09-P19,2026-11-10,entrance,none,
+SYNTHETIC,T09,T09-P20,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P21,2026-11-10,entrance,none,
+SYNTHETIC,T09,T09-P22,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T09,T09-P23,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T09,T09-P24,2026-11-10,entrance,none,
+SYNTHETIC,T09,T09-P25,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P26,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T09,T09-P27,2026-11-10,centre,none,
+SYNTHETIC,T09,T09-P28,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T09,T09-P29,2026-11-10,entrance,none,
+SYNTHETIC,T09,T09-P30,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T10,T10-P01,2026-11-10,sides,none,
+SYNTHETIC,T10,T10-P02,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T10,T10-P03,2026-11-10,sides,fruit drop,expert not yet consulted
+SYNTHETIC,T10,T10-P04,2026-11-10,centre,none,
+SYNTHETIC,T10,T10-P05,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P06,2026-11-10,entrance,flower drop,expert not yet consulted
+SYNTHETIC,T10,T10-P07,2026-11-10,sides,none,
+SYNTHETIC,T10,T10-P08,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P09,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P10,2026-11-10,sides,none,
+SYNTHETIC,T10,T10-P11,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T10,T10-P12,2026-11-10,centre,none,
+SYNTHETIC,T10,T10-P13,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T10,T10-P14,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T10,T10-P15,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P16,2026-11-10,sides,none,
+SYNTHETIC,T10,T10-P17,2026-11-10,centre,none,
+SYNTHETIC,T10,T10-P18,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T10,T10-P19,2026-11-10,sides,none,
+SYNTHETIC,T10,T10-P20,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T10,T10-P21,2026-11-10,sides,none,
+SYNTHETIC,T10,T10-P22,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T10,T10-P23,2026-11-10,centre,none,
+SYNTHETIC,T10,T10-P24,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P25,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P26,2026-11-10,entrance,fruit drop,expert not yet consulted
+SYNTHETIC,T10,T10-P27,2026-11-10,centre,none,
+SYNTHETIC,T10,T10-P28,2026-11-10,entrance,none,
+SYNTHETIC,T10,T10-P29,2026-11-10,entrance,wilting,expert not yet consulted
+SYNTHETIC,T10,T10-P30,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T11,T11-P01,2026-11-10,sides,none,
+SYNTHETIC,T11,T11-P02,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T11,T11-P03,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T11,T11-P04,2026-11-10,sides,none,
+SYNTHETIC,T11,T11-P05,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P06,2026-11-10,sides,none,
+SYNTHETIC,T11,T11-P07,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P08,2026-11-10,centre,wilting,expert not yet consulted
+SYNTHETIC,T11,T11-P09,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T11,T11-P10,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P11,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T11,T11-P12,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P13,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P14,2026-11-10,sides,none,
+SYNTHETIC,T11,T11-P15,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P16,2026-11-10,entrance,yellowing,expert not yet consulted
+SYNTHETIC,T11,T11-P17,2026-11-10,centre,none,
+SYNTHETIC,T11,T11-P18,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P19,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T11,T11-P20,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T11,T11-P21,2026-11-10,centre,wilting,expert not yet consulted
+SYNTHETIC,T11,T11-P22,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P23,2026-11-10,sides,wilting,expert not yet consulted
+SYNTHETIC,T11,T11-P24,2026-11-10,entrance,none,
+SYNTHETIC,T11,T11-P25,2026-11-10,sides,none,
+SYNTHETIC,T11,T11-P26,2026-11-10,sides,none,
+SYNTHETIC,T11,T11-P27,2026-11-10,centre,none,
+SYNTHETIC,T11,T11-P28,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T11,T11-P29,2026-11-10,centre,none,
+SYNTHETIC,T11,T11-P30,2026-11-10,sides,none,
+SYNTHETIC,T12,T12-P01,2026-11-10,sides,none,
+SYNTHETIC,T12,T12-P02,2026-11-10,sides,none,
+SYNTHETIC,T12,T12-P03,2026-11-10,centre,none,
+SYNTHETIC,T12,T12-P04,2026-11-10,sides,flower drop,expert not yet consulted
+SYNTHETIC,T12,T12-P05,2026-11-10,centre,none,
+SYNTHETIC,T12,T12-P06,2026-11-10,entrance,none,
+SYNTHETIC,T12,T12-P07,2026-11-10,centre,none,
+SYNTHETIC,T12,T12-P08,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T12,T12-P09,2026-11-10,centre,none,
+SYNTHETIC,T12,T12-P10,2026-11-10,entrance,none,
+SYNTHETIC,T12,T12-P11,2026-11-10,entrance,fruit cracking,expert not yet consulted
+SYNTHETIC,T12,T12-P12,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T12,T12-P13,2026-11-10,entrance,none,
+SYNTHETIC,T12,T12-P14,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T12,T12-P15,2026-11-10,entrance,flower drop,expert not yet consulted
+SYNTHETIC,T12,T12-P16,2026-11-10,entrance,none,
+SYNTHETIC,T12,T12-P17,2026-11-10,sides,yellowing,expert not yet consulted
+SYNTHETIC,T12,T12-P18,2026-11-10,sides,none,
+SYNTHETIC,T12,T12-P19,2026-11-10,centre,leaf damage,expert not yet consulted
+SYNTHETIC,T12,T12-P20,2026-11-10,sides,fruit cracking,expert not yet consulted
+SYNTHETIC,T12,T12-P21,2026-11-10,centre,yellowing,expert not yet consulted
+SYNTHETIC,T12,T12-P22,2026-11-10,centre,none,
+SYNTHETIC,T12,T12-P23,2026-11-10,centre,fruit cracking,expert not yet consulted
+SYNTHETIC,T12,T12-P24,2026-11-10,entrance,none,
+SYNTHETIC,T12,T12-P25,2026-11-10,sides,none,
+SYNTHETIC,T12,T12-P26,2026-11-10,entrance,none,
+SYNTHETIC,T12,T12-P27,2026-11-10,entrance,leaf damage,expert not yet consulted
+SYNTHETIC,T12,T12-P28,2026-11-10,centre,none,
+SYNTHETIC,T12,T12-P29,2026-11-10,sides,none,
+SYNTHETIC,T12,T12-P30,2026-11-10,sides,flower drop,expert not yet consulted

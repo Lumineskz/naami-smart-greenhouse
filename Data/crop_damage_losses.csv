@@ -1,0 +1,37 @@
+data_status,tunnel_id,crop_batch,loss_stage,reason,damaged_or_rejected_kg
+SYNTHETIC,T01,T01-C1,pre-harvest,plant damage,17.0
+SYNTHETIC,T01,T01-C1,harvest,cracked/undersized fruit,17.9
+SYNTHETIC,T01,T01-C1,post-harvest,bruising in transport,21.5
+SYNTHETIC,T02,T02-C1,pre-harvest,plant damage,9.9
+SYNTHETIC,T02,T02-C1,harvest,cracked/undersized fruit,18.8
+SYNTHETIC,T02,T02-C1,post-harvest,bruising in transport,14.7
+SYNTHETIC,T03,T03-C1,pre-harvest,plant damage,12.6
+SYNTHETIC,T03,T03-C1,harvest,cracked/undersized fruit,18.4
+SYNTHETIC,T03,T03-C1,post-harvest,bruising in transport,21.3
+SYNTHETIC,T04,T04-C1,pre-harvest,plant damage,20.2
+SYNTHETIC,T04,T04-C1,harvest,cracked/undersized fruit,17.6
+SYNTHETIC,T04,T04-C1,post-harvest,bruising in transport,13.8
+SYNTHETIC,T05,T05-C1,pre-harvest,plant damage,20.7
+SYNTHETIC,T05,T05-C1,harvest,cracked/undersized fruit,16.1
+SYNTHETIC,T05,T05-C1,post-harvest,bruising in transport,20.1
+SYNTHETIC,T06,T06-C1,pre-harvest,plant damage,14.9
+SYNTHETIC,T06,T06-C1,harvest,cracked/undersized fruit,30.2
+SYNTHETIC,T06,T06-C1,post-harvest,bruising in transport,10.9
+SYNTHETIC,T07,T07-C1,pre-harvest,plant damage,22.8
+SYNTHETIC,T07,T07-C1,harvest,cracked/undersized fruit,19.3
+SYNTHETIC,T07,T07-C1,post-harvest,bruising in transport,9.1
+SYNTHETIC,T08,T08-C1,pre-harvest,plant damage,10.4
+SYNTHETIC,T08,T08-C1,harvest,cracked/undersized fruit,25.9
+SYNTHETIC,T08,T08-C1,post-harvest,bruising in transport,15.4
+SYNTHETIC,T09,T09-C1,pre-harvest,plant damage,9.0
+SYNTHETIC,T09,T09-C1,harvest,cracked/undersized fruit,14.2
+SYNTHETIC,T09,T09-C1,post-harvest,bruising in transport,14.9
+SYNTHETIC,T10,T10-C1,pre-harvest,plant damage,5.2
+SYNTHETIC,T10,T10-C1,harvest,cracked/undersized fruit,18.6
+SYNTHETIC,T10,T10-C1,post-harvest,bruising in transport,24.4
+SYNTHETIC,T11,T11-C1,pre-harvest,plant damage,8.5
+SYNTHETIC,T11,T11-C1,harvest,cracked/undersized fruit,19.6
+SYNTHETIC,T11,T11-C1,post-harvest,bruising in transport,23.0
+SYNTHETIC,T12,T12-C1,pre-harvest,plant damage,13.3
+SYNTHETIC,T12,T12-C1,harvest,cracked/undersized fruit,15.4
+SYNTHETIC,T12,T12-C1,post-harvest,bruising in transport,5.9

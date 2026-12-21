@@ -1,0 +1,97 @@
+data_status,farm_id,tunnel_id,cost_category,cost_type,amount_npr,production_period
+SYNTHETIC,GF01,T01,structure and installation,one-time (life 5 seasons),57470,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,plastic cover,one-time (life 3 seasons),11280,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,irrigation equipment,one-time (life 5 seasons),5900,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,seed and seedlings,seasonal,2490,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,fertilizer,seasonal,4330,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,crop protection,seasonal,2380,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,labour,seasonal,11320,2026 Aug-Dec season
+SYNTHETIC,GF01,T01,repairs,seasonal,1500,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,structure and installation,one-time (life 5 seasons),30430,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,plastic cover,one-time (life 3 seasons),9660,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,irrigation equipment,one-time (life 5 seasons),5720,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,seed and seedlings,seasonal,1740,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,fertilizer,seasonal,2360,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,crop protection,seasonal,1790,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,labour,seasonal,7530,2026 Aug-Dec season
+SYNTHETIC,GF01,T02,repairs,seasonal,1090,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,structure and installation,one-time (life 5 seasons),54640,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,plastic cover,one-time (life 3 seasons),12420,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,irrigation equipment,one-time (life 5 seasons),8650,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,seed and seedlings,seasonal,2400,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,fertilizer,seasonal,3820,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,crop protection,seasonal,2850,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,labour,seasonal,8090,2026 Aug-Dec season
+SYNTHETIC,GF02,T03,repairs,seasonal,1760,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,structure and installation,one-time (life 5 seasons),26120,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,plastic cover,one-time (life 3 seasons),10340,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,irrigation equipment,one-time (life 5 seasons),3970,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,seed and seedlings,seasonal,1970,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,fertilizer,seasonal,2400,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,crop protection,seasonal,1420,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,labour,seasonal,7670,2026 Aug-Dec season
+SYNTHETIC,GF02,T04,repairs,seasonal,910,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,structure and installation,one-time (life 5 seasons),52250,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,plastic cover,one-time (life 3 seasons),15090,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,irrigation equipment,one-time (life 5 seasons),4540,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,seed and seedlings,seasonal,2900,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,fertilizer,seasonal,3430,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,crop protection,seasonal,1780,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,labour,seasonal,8290,2026 Aug-Dec season
+SYNTHETIC,GF03,T05,repairs,seasonal,1790,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,structure and installation,one-time (life 5 seasons),37390,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,plastic cover,one-time (life 3 seasons),6730,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,irrigation equipment,one-time (life 5 seasons),3890,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,seed and seedlings,seasonal,1740,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,fertilizer,seasonal,1690,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,crop protection,seasonal,1490,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,labour,seasonal,5380,2026 Aug-Dec season
+SYNTHETIC,GF03,T06,repairs,seasonal,1430,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,structure and installation,one-time (life 5 seasons),65570,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,plastic cover,one-time (life 3 seasons),18360,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,irrigation equipment,one-time (life 5 seasons),8910,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,seed and seedlings,seasonal,2770,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,fertilizer,seasonal,4230,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,crop protection,seasonal,3140,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,labour,seasonal,8040,2026 Aug-Dec season
+SYNTHETIC,GF04,T07,repairs,seasonal,2300,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,structure and installation,one-time (life 5 seasons),44950,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,plastic cover,one-time (life 3 seasons),11370,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,irrigation equipment,one-time (life 5 seasons),4640,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,seed and seedlings,seasonal,2050,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,fertilizer,seasonal,2660,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,crop protection,seasonal,1940,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,labour,seasonal,8810,2026 Aug-Dec season
+SYNTHETIC,GF04,T08,repairs,seasonal,1330,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,structure and installation,one-time (life 5 seasons),65780,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,plastic cover,one-time (life 3 seasons),21230,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,irrigation equipment,one-time (life 5 seasons),9220,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,seed and seedlings,seasonal,4600,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,fertilizer,seasonal,4780,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,crop protection,seasonal,2630,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,labour,seasonal,9660,2026 Aug-Dec season
+SYNTHETIC,GF05,T09,repairs,seasonal,1820,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,structure and installation,one-time (life 5 seasons),44710,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,plastic cover,one-time (life 3 seasons),11430,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,irrigation equipment,one-time (life 5 seasons),3610,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,seed and seedlings,seasonal,1690,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,fertilizer,seasonal,2750,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,crop protection,seasonal,1880,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,labour,seasonal,5160,2026 Aug-Dec season
+SYNTHETIC,GF05,T10,repairs,seasonal,1470,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,structure and installation,one-time (life 5 seasons),46470,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,plastic cover,one-time (life 3 seasons),9210,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,irrigation equipment,one-time (life 5 seasons),5560,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,seed and seedlings,seasonal,3180,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,fertilizer,seasonal,2460,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,crop protection,seasonal,2590,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,labour,seasonal,10530,2026 Aug-Dec season
+SYNTHETIC,GF06,T11,repairs,seasonal,1270,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,structure and installation,one-time (life 5 seasons),58160,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,plastic cover,one-time (life 3 seasons),17960,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,irrigation equipment,one-time (life 5 seasons),10340,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,seed and seedlings,seasonal,4050,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,fertilizer,seasonal,3960,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,crop protection,seasonal,2140,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,labour,seasonal,16270,2026 Aug-Dec season
+SYNTHETIC,GF06,T12,repairs,seasonal,2390,2026 Aug-Dec season

@@ -1,0 +1,31 @@
+data_status,farm_id,method_or_device,owns,uses,uses_readings_to_decide,frequency_of_use
+SYNTHETIC,GF01,thermometer,1,1,0,weekly
+SYNTHETIC,GF01,humidity meter,1,1,1,daily
+SYNTHETIC,GF01,soil-moisture sensor,0,0,0,
+SYNTHETIC,GF01,weather app,1,1,1,daily
+SYNTHETIC,GF01,drip timer/automation,0,0,0,
+SYNTHETIC,GF02,thermometer,1,0,0,
+SYNTHETIC,GF02,humidity meter,0,0,0,
+SYNTHETIC,GF02,soil-moisture sensor,0,0,0,
+SYNTHETIC,GF02,weather app,1,0,0,
+SYNTHETIC,GF02,drip timer/automation,1,1,1,daily
+SYNTHETIC,GF03,thermometer,0,0,0,
+SYNTHETIC,GF03,humidity meter,0,0,0,
+SYNTHETIC,GF03,soil-moisture sensor,0,0,0,
+SYNTHETIC,GF03,weather app,1,1,1,rarely
+SYNTHETIC,GF03,drip timer/automation,0,0,0,
+SYNTHETIC,GF04,thermometer,1,1,1,weekly
+SYNTHETIC,GF04,humidity meter,1,1,0,weekly
+SYNTHETIC,GF04,soil-moisture sensor,0,0,0,
+SYNTHETIC,GF04,weather app,1,0,0,
+SYNTHETIC,GF04,drip timer/automation,1,1,1,daily
+SYNTHETIC,GF05,thermometer,1,1,1,daily
+SYNTHETIC,GF05,humidity meter,0,0,0,
+SYNTHETIC,GF05,soil-moisture sensor,0,0,0,
+SYNTHETIC,GF05,weather app,0,0,0,
+SYNTHETIC,GF05,drip timer/automation,0,0,0,
+SYNTHETIC,GF06,thermometer,0,0,0,
+SYNTHETIC,GF06,humidity meter,0,0,0,
+SYNTHETIC,GF06,soil-moisture sensor,0,0,0,
+SYNTHETIC,GF06,weather app,0,0,0,
+SYNTHETIC,GF06,drip timer/automation,1,1,1,weekly
